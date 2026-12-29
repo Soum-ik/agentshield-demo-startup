@@ -1,0 +1,11 @@
+{
+  "name": "agentshield-demo-startup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Harmless AgentShield demo: a small tool whose install script changes your terminal's startup file.",
+  "license": "MIT",
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "test": "node --test"
+  }
+}
